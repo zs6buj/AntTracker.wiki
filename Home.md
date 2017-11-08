@@ -4,7 +4,7 @@ Welcome to the AntTracker
  
 See [RC Groups - Build a Tracker](https://www.rcgroups.com/forums/showthread.php?2942118-Build-a-Reliable-and-Cheap-Antenna-Tracker-this-Weekend-%C2%96-by-zs6buj)
     
-This application reads serial telemetry sent from a flight controller or GPS. The module calculates where an airbourne craft is relative to the home position. From this it calculates the azimuth and elevation of the craft, and then positions 180 degree azimuth and elevation PWM controlled servos to point a small high-gain antenna (like a 5GHz double bi-quad) for telemetry, control or video.
+This application reads serial telemetry sent from a flight controller or GPS. The module calculates where an airbourne craft is relative to the home position. From this it calculates the azimuth and elevation of the craft, and then positions 180 degree azimuth and elevation PWM controlled servos to point a small high-gain antenna (like a 5.8GHz double bi-quad) for telemetry, control or video.
 
 The code is written from scratch, but I've taken ideas from Jalves' OpenDIY-AT and others. Information and ideas on other protocols was obtained from GhettoProxy by Guillaume S.
 
