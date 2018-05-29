@@ -10,13 +10,13 @@ calculates the azimuth and elevation of the craft, and then positions azimuth an
 elevation PWM controlled servos to point a direction high-gain antenna for telemetry, 
 RC or/and and video.
 
-I your servo pair is of the 180 degree type, be sure to comment out this line like 
+If your servo pair is of the 180 degree type, be sure to comment out this line like 
 this:    //#define Az_Servo_360 
 
 Note that the elevation (180 degree) servo flips over to cover the field-of-view behind 
 you when the craft enters that space.
 
-I your servo pair comprises a 360 degree azimuth servo and 90 degree elevation servo, be 
+If your servo pair comprises a 360 degree azimuth servo and 90 degree elevation servo, be 
 sure to un-comment out this line like this:    #define Az_Servo_360 
 
 The code is written from scratch, but I've taken ideas from Jalves' OpenDIY-AT and others. 
