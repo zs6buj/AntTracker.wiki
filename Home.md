@@ -27,7 +27,7 @@ and second (multi) serial port(s) for debugging. The arduino Teensy 3.x is also 
 but much more expensive. The arduino mini pro or similar can be made to work but is not 
 recommended for perfomance reasons and lack of second (debugging) serial port.
 
-To use the AntTRacker, position it with the antenna facing the centre of the field in front 
+To use the AntTracker, position it with the antenna facing the centre of the field in front 
 of you. Position the craft a few metres further, also facing the same heading for take-off. 
 Tracking (movement of the antenna) will occur only when the craft is more than minDist = 4 
 metres from home because accuracy increases sharply thereafter.
