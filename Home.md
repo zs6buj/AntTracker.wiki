@@ -18,7 +18,8 @@ you when the craft enters that space.
 
 If your servo pair comprises a 360 degree azimuth servo and 90 degree elevation servo, be 
 sure to un-comment out this line like this:    #define Az_Servo_360 
-360 degree code by macfly
+
+360 degree code by macfly1202
 
 The code is written from scratch, but I've taken ideas from Jalves' OpenDIY-AT and others. 
 Information and ideas on other protocols was obtained from GhettoProxy by Guillaume S.
