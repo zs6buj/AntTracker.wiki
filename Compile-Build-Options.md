@@ -12,12 +12,11 @@
 
     //#define Az_Servo_360 
 
-
   Note that the elevation (180 degree) servo flips over to cover the field-of-view behind 
   you when the craft enters that space.
 
   If your servo pair comprises a 360 degree azimuth servo and 90 degree elevation servo, please
   un-comment the line like this:    
 
-  #define Az_Servo_360 - 360 degree - code contributed by macfly1202
+  `#define Az_Servo_360 - 360 degree - code contributed by macfly120`2
   
