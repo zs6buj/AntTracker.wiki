@@ -1,25 +1,51 @@
-When your flight system includes a compass/magnetometer:
+ After the craft and the tracker have been powered on, and any telemetry is received by 
+  the tracker, the tracker's LED flashes slowly. After a good GPS lock is received, the 
+  tracker's LED flashes fast.
 
-0 Be sure to comment out this line like this :  //#define No_Compass  
-1 Power up the craft.
-2 Power up the ground ground system.
-3 Power up the AntTracker.
-4 When AntTracker successfully connects to the ground system, the LED on the front flashes slowly.
-5 When AntTracker receives its first good GPS location record, the LED flashes fast.
-6 Make sure the front of your craft is pointing in the direction of the AntTracker antenna at rest.
-  The compass heading of the craft now determines the relative heading of the AntTracker antenna.
-7 Push the home button to register the home position and heading.  The LED goes solidly on.
-8 Enjoy your flight! The Tracker will track your craft anywhere in the hemisphere around you.
+  Now, in order to establish the home position, push the Set_Home button. The LED goes on 
+  solid.(If your craft has no FC and compass, see Heading_Source discussion below);
 
-When your flight system does NOT include a compass/magnetometer:
+  For the tracker to position the servos relative to the compass direction of the craft,
+  it needs to know the compass direction in degrees where the tracker antenna is pointing 
+  at rest. For convenience we call this the Heading_Source. Three possible heading sources 
+  are available:
 
-0 Be sure to un-comment this line like this :  #define No_Compass  
-1 Power up the craft.
-2 Power up the ground system.
-3 Power up the AntTracker.
-4 When AntTracker successfully connects to the ground system, the LED on the front flashes slowly.
-5 When AntTracker receives its first 3D fix GPS location record, the LED flashes fast.
-6 Pick up your craft and walk forward several metres (4 to 8) in the direction of the AntTracker antenna at rest.
-  This deternines the relative heading for the AntTracker antenna.
-7 Return and push the home button to register the home position and heading. The LED goes solidly on.
-8 Enjoy your flight! The Tracker will track your craft anywhere in the hemisphere around you.
+    1) Flight Computer - use this if your craft has a Flight Computer with a compass
+ 
+     Allign the craft's heading (where the nose points) with the direction of the tracker 
+    antenna, and press the Set_Home button. The tracker will use the heading of the craft 
+    obtained from the craft's Flight Computer via telemetry.
+    
+    2) GPS - use this if your craft has a GPS, but no FC or compass
+ 
+    Position the tracker box such that the antenna faces the field straight ahead. Power up
+    the craft and tracker, and wait for a good GPS lock. The tracker's LED will flash fast. 
+    Walk several metres (say 5) straight ahead with the craft, place it on the ground, 
+    return and press the Set_Home button. The tracker calculates the compass direction of a 
+    vector (line) from where the craft was at the first GPS lock, to where it was when the 
+    Set_Home button was pressed, then use as the assumed direction of the tracker antenna. 
+    
+    3) Tracker's Own Compass - use this if your craft has a GPS, but no FC or compass
+ 
+    Glue a suitable magnetometer anywhere on the tracker box, facing the direction of the 
+    antenna at rest.
+
+  Note that tracking (movement of the antenna) will occur only when the craft is more than 
+  minDist = 4 metres from home because accuracy increases sharply thereafter.   
+    
+  Before you build/compile the tracker firmware, be sure to un-comment the appropriate 
+  #define macro according to your choice of heading source:
+
+  //#define Heading_Source   1  // GPS 
+  //#define Heading_Source   2  // Flight Computer 
+  #define Heading_Source   3  // Tracker_Compass   
+
+  If your servo pair is of the 180 degree type, be sure to comment out this line like 
+  this:    //#define Az_Servo_360 
+
+  Note that the elevation (180 degree) servo flips over to cover the field-of-view behind 
+  you when the craft enters that space.
+
+  If your servo pair comprises a 360 degree azimuth servo and 90 degree elevation servo, please
+  un-comment the line like this:    #define Az_Servo_360 - 360 degree code contributed by macfly1202
+  
