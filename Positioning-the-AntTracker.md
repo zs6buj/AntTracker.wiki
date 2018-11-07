@@ -22,3 +22,10 @@
  
     Glue a suitable magnetometer anywhere on the tracker box, facing the direction of the 
     antenna at rest.
+
+  Before you build/compile the tracker firmware, be sure to un-comment the appropriate 
+  #define macro according to your choice of heading source:
+
+  //#define Heading_Source   1  // GPS 
+  //#define Heading_Source   2  // Flight Computer 
+  #define Heading_Source   3  // Tracker_Compass   
