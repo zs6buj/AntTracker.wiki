@@ -5,7 +5,7 @@
 
     1) Flight Computer - use this if your craft has a Flight Computer with a compass
  
-     Allign the craft's heading (where the nose points) with the direction of the tracker 
+     Align the craft's heading (where the nose points) with the direction of the tracker 
     antenna, and press the Set_Home button. The tracker will use the heading of the craft 
     obtained from the craft's Flight Computer via telemetry.
     
