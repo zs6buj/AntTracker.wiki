@@ -12,4 +12,6 @@ RC or/and and video.
 
 Version 2.00 supports Mavlink 1 &2, FrSky D, X and S.Port Passthrough, and LTM.
 
+Includes support for 0.96 Inch I2C OLED Display Module
+
 MSP and GPS are work-in-progress.
