@@ -14,5 +14,3 @@ Version 2.00 supports Mavlink 1 & 2, FrSky D, X thru S.Port/FPort Passthrough, a
 Version 2.11 and later supports the ESP32 Dev Board board with WiFi or Bluetooth telemetry input
 
 Includes support for 0.96 Inch I2C OLED Display Module, and on-the box GPS and/or Compass.
-
-MSP still outstanding
