@@ -6,6 +6,18 @@ In the Arduino IDE, click on **File**, then **Preferences**, then open the **Add
 
 `https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json`
 
+and click **OK**
+
+Now navigate to **Sketch, Include Library, Manage Libraries..**
+
+![](https://i.imgur.com/wqzfajK.jpg)
+
+and search for STM32
+
+
+![](https://i.imgur.com/wHFQUwv.jpg)
+
+Install the latest core for**STM32 MCU based boards**
 
 Now click on **Tools** along the top line, then select **Boards** and **"STM32 board groups (Boards .. number)"**, then click on "**Generic STM32F1 series**"
 
