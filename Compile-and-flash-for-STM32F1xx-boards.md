@@ -8,9 +8,9 @@ In the Arduino IDE, click on **File**, then **Preferences**, then open the **Add
 
 and click **OK**
 
-Now navigate to **Sketch, Include Library, Manage Libraries..**
+Now navigate to **Tools, Boards, Boards Manager**
 
-![](https://i.imgur.com/wqzfajK.jpg)
+![](https://i.imgur.com/OcqXdmj.jpg)
 
 and search for STM32
 
