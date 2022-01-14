@@ -1,5 +1,4 @@
-  Before you build/compile the tracker firmware, you should edit config.h according to your circumstances and equipment. 
-
+  Before you build/compile the tracker firmware, you should edit config.h according to your circumstances and equipment 
 
   Select Input Channel       How does telemetry enter the tracker?
 
@@ -28,45 +27,44 @@
  3 Trackerbox_Compass 
  4 Trackerbox_GPS_And_Compass
 
- Select magnetometer (compass) type
- 1 HMC5883L   
- 2 QMC5883L
+ Select magnetometer (compass) type, #define one
+ HMC5883L   
+ QMC5883L
 
  If the tracker box has a GPS AND a compass attached, we support a moving tracker. For example,`
  the tracker could be on one moving vehicle and track a second moving vehicle, or a 'plane could `
  always point an antenna at home base.`
 
-`//=================================================================================================`
-`//                              S E T   H O M E   O N   A R M`
-`//#define SET_HOME_AT_ARM_TIME      // else set home location with push button`
-`//=================================================================================================`
+ Set 'Home' position on arming of motors, else set home position when button pushed 
+ #define SET_HOME_AT_ARM_TIME     
 
-`#define home_decay_secs 60  // Home data decay secs. if power lost and restored within decay secs, Home is restored from NVM.`
+ If power is lost and restored within decay secs, the home position is restored from non volatile memory (NVM) #define 
+ #home_decay_secs 60 
 
-`//=================================================================================================`
-`//                      D E F A U L T   B L U E T O O T H   S E T T I N G S   `
-`//=================================================================================================`
-`// NOTE: The Bluetooth class library uses a lot of application memory. During Compile/Flash`
-`//  you may need to select Tools/Partition Scheme: "Minimal SPIFFS (1.9MB APP ...) in the Arduino IDE`
+ Set Bluetooth Settings by un-commenting the appropriate #define
+ NOTE: The Bluetooth class library uses a lot of application memory. During Compile/Flash
+ you may need to select Tools/Partition Scheme: "Minimal SPIFFS (1.9MB APP ...) in the Arduino IDE
 
-`#define mavBT_Mode  1           // Master Mode - active, initiate connection with slave (name)`
-`//#define mavBT_Mode  2           // Slave Mode - passive, advertise our hostname & wait for master to connect to us`
-`const char* mavBT_Slave_Name   =   "Mavlink2BT"; //  "TARANISEP";  // Example`
+ We have two possible Bluetooth channels, one for Mavlink and another for FrSky telemetry
 
-`#define frsBT_Mode  1           // Master Mode - active, initiate connection with slave (name)`
-`//#define frsBT_Mode  2           // Slave Mode - passive, advertise our hostname & wait for master to connect to us`
-`const char* frsBT_Slave_Name   =   "Frs2BT"; `
-`//=========================================================================================================`
-`//                                    O T H E R   S E T T I N G S`
-`//=========================================================================================================`
-`//#define QLRS           // Un-comment if you use the QLRS variant of Mavlink `
+ Mavlink
+ 1 Master Mode - active, initiate connection with slave name
+ 2 Slave Mode - passive, advertise our hostname & wait for master to connect to us
+ Now enter the Mavlink slave name between the double quotes, for example "Mavlink2BT" or "TARANISEP"
 
-`#define Data_Streams_Enabled        // Requests data streams from FC. Requires both rx and tx lines to FC. Rather set SRn in Mission Planner`
+ FrSky
+ 1 Master Mode - active, initiate connection with slave name
+ 2 Slave Mode - passive, advertise our hostname & wait for master to connect to us
+ Now enter the Mavlink slave name between the double quotes, for example "Frs2BT"
 
 
-`//=========================================================================================================`
-`//                                    S E R V O   S E T T I N G S`
-`//=========================================================================================================`
+ Select these General Settings by un-commenting the appropriate #define
+ #define QLRS    variant of Mavlink 
+ #define Data_Streams_Enabled   This option requests data streams to be sent from FC. Requires both rx and tx lines to FC. Rather set SRx in Mission Planner
+
+
+ Select Servo Settings by un-commenting the appropriate #define
+
 
   `//#define Az_Servo_360         // Means the azimuth servo can point in a 360 deg circle, elevation servo 90 deg`
                                  `// Default (comment out #define above) is 180 deg azimuth and flip over 180 deg elevation `
