@@ -1,44 +1,40 @@
   Before you build/compile the tracker firmware, you should edit config.h according to your circumstances and equipment. 
 
-`//=================================================================================================`
-`//                           I N P U T   C H A N N E L       How does telemetry enter the tracker?`
-`//=================================================================================================`
-`// Choose one only of these input channels `
-`#define Telemetry_In  0    // Serial Port (default) - all protocols        `
-`//#define Telemetry_In  1    // Mavlink BlueTooth Classic- ESP32 `
-`//#define Telemetry_In  2    // Mavlink WiFi - ESP only`
-`//#define Telemetry_In  3    // FrSky UDP - ESP only`
-`//#define Telemetry_In  4    // FrSky BT classic - ESP32 only`
 
-`//=================================================================================================`
-`//                                 T E L E M E T R Y   P R O T O C O L`
-`//=================================================================================================`
-`// Select only one telemetry PROTOCOL here`
-`//#define PROTOCOL 0     // AUTO detect protocol`
-`#define PROTOCOL 1     // Mavlink 1`
-`//#define PROTOCOL 2     // Mavlink 2`
-`//#define PROTOCOL 3     // FrSky S.Port`
-`//#define PROTOCOL 4     // FrSky F.Port 1`
-`//#define PROTOCOL 5     // FrSky F.Port 2`
-`//#define PROTOCOL 6     // LTM`
-`//#define PROTOCOL 7     // MSP`
-`//#define PROTOCOL 8     // GPS NMEA`
+  Select Input Channel       How does telemetry enter the tracker?
 
-`//=================================================================================================`
-`//                                      H E A D I N G   S O U R C E`
-`//=================================================================================================`
-`// Select one heading source. We need this to relate the external world of co-ordinates to the internal tracker co_ordinates.`
-`//#define Heading_Source  1     // 1=Flight Computer GPS, `
-`#define Heading_Source  2     // 2=Flight Computer Compass`
-`//#define Heading_Source  3     // 3=Trackerbox_Compass `
-`//#define Heading_Source  4     // 4=Trackerbox_GPS_And_Compass`
+ Select one only of these input channels by un-commenting the appropriate #define in config.h 
+ 0    Serial Port (default) - all protocols        
+ 1    Mavlink BlueTooth Classic- ESP32 
+ 2    Mavlink WiFi - ESP only
+ 3    FrSky UDP - ESP only
+ 4    FrSky BT classic - ESP32 only
 
-`//#define HMC5883L            // Select compass type`
-`#define QMC5883L`
+ Select only one Telemetry Protocol by un-commenting the appropriate #define
 
-`// If the tracker box has a GPS AND a compass attached, we support a moving tracker. For example,`
-`// the tracker could be on one moving vehicle and track a second moving vehicle, or a 'plane could `
-`// always point an antenna at home base.`
+ 0 AUTO detect protocol
+ 1 Mavlink 1
+ 2 Mavlink 2
+ 3 FrSky S.Port
+ 4 rSky F.Port 1
+ 5 FrSky F.Port 2
+ 6 LTM
+ 7 MSP (not implemented)
+ 8 GPS NMEA
+
+ Select one heading source. We use this to relate the external world of co-ordinates to the internal tracker co-ordinates.
+ 1 Flight Computer GPS 
+ 2 Flight Computer Compass
+ 3 Trackerbox_Compass 
+ 4 Trackerbox_GPS_And_Compass
+
+ Select magnetometer (compass) type
+ 1 HMC5883L   
+ 2 QMC5883L
+
+ If the tracker box has a GPS AND a compass attached, we support a moving tracker. For example,`
+ the tracker could be on one moving vehicle and track a second moving vehicle, or a 'plane could `
+ always point an antenna at home base.`
 
 `//=================================================================================================`
 `//                              S E T   H O M E   O N   A R M`
