@@ -9,8 +9,7 @@
 7 ESP32 Dev Module with ILI9341 2.8" colour TFT SPI 240x320
 
 
-  Select Input Channel. How does telemetry enter the tracker?
-
+ Select Input Channel. How does telemetry enter the tracker?
  Select one only of these input channels by un-commenting the appropriate #define in config.h 
  0    Serial Port (default) - all protocols        
  1    Mavlink BlueTooth Classic- ESP32 
@@ -112,8 +111,7 @@
     minElPWM = 700  - front`
     maxElPWM = 2257;  // back  `
   #endif
-
-   
+  
  Set WiFi options by inserting your desired values. These are working examples.
  #define Start_WiFi - Start WiFi at startup, override startWiFi pin`
  #define HostName  "Frs2BT" - This translator's host name`
@@ -121,29 +119,29 @@
  #define APpw       "12345678"   - Change me! Must be >= 8 chars
  #define APchannel   9  - The wifi channel to use for our AP
  #define STAssid   "FrSkyToWiFi" - Target AP to connect to (in STA mode) 
- #define STApw      "password"   - Target AP password (in STA mode). Must be >= 8 chars      `
+ #define STApw      "password"   - Target AP password (in STA mode). Must be >= 8 chars      
 
-Choose one default mode for ESP only - AP m STA means connect to a known host`
-#define WiFi_Mode   1  //AP means advertise as an access point (hotspot).     `
-#define WiFi_Mode   2  // STA means connect to a known host
-#define WiFi_Mode   3  // (STA>AP) STA failover to AP - means try to connect to STA, but if you can't failover to AP mode
+ Choose one default mode for ESP only - AP m STA means connect to a known host
+ 1  - AP means advertise as an access point (hotspot)     
+ 2 - STA means connect to a known host
+ 3 - (STA>AP) STA failover to AP - means try to connect to STA, but if you can't failover to AP mode
 
-Choose one default protocol - for ESP only
-#define WiFi_Protocol 1  - TCP/IP
-#define WiFi_Protocol 2  - UDP 
+ Choose one default protocol - for ESP only
+ #define WiFi_Protocol 1  - TCP/IP
+ #define WiFi_Protocol 2  - UDP 
 
-Enter your STA mode name and password here. These are working examples.
-STAssid =  "EZ-WifiBroadcast" - name
-STApw =       "wifibroadcast" - password     
+ Enter your STA mode name and password here. These are working examples.
+ STAssid =  "EZ-WifiBroadcast" - name
+ STApw =       "wifibroadcast" - password     
 
-Another example    `
-STAssid =     "TXMOD-54-DD-FE"
-STApw =       "txmod123"
+ Another example    `
+ STAssid =     "TXMOD-54-DD-FE"
+ STApw =       "txmod123"
 
-Enter your WiFi port numbers for TCP and UDP here. Your local port must match 
-TCP_localPort = 5760 - You listen on this read port     
-TCP_remotePort = 5760 - You send to this port    
-UDP_localPort = 14550 - Mavlink readPort. If you have declared a FrSky port, the port number will be UDP_localPort +1
-UDP_remotePort = 14555 - Mavlink sendPort. If you have declared a FrSky port, the port number will be UDP_remotePort +1
+ Enter your WiFi port numbers for TCP and UDP here. Your local port must match 
+ TCP_localPort = 5760 - You listen on this read port     
+ TCP_remotePort = 5760 - You send to this port    
+ UDP_localPort = 14550 - Mavlink readPort. If you have declared a FrSky port, the port number will be UDP_localPort +1
+ UDP_remotePort = 14555 - Mavlink sendPort. If you have declared a FrSky port, the port number will be UDP_remotePort +1
 
 
