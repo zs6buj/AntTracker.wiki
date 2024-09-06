@@ -4,7 +4,7 @@ Welcome to the AntTracker
  
 See [RC Groups - Build a Tracker](https://www.rcgroups.com/forums/showthread.php?2942118-Build-a-Reliable-and-Cheap-Antenna-Tracker-this-Weekend-%C2%96-by-zs6buj)
     
-This application reads Serial, WiFi or Bluetooth telemetry sent from a flight controller or GPS. The module 
+This application reads Serial, WiFi, Bluetooth, BLE or ESP_NOW telemetry sent from a flight controller or GPS. The module 
 calculates where an airborne 'craft is relative to the home position. From this it 
 calculates the azimuth and elevation of the craft, and then positions azimuth and 
 elevation PWM controlled servos to point a directional high-gain antenna for telemetry, 
