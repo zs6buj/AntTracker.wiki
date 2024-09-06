@@ -13,4 +13,4 @@ This application reads **UART**, **WiFi**, **BT Classi**c, **BLE4.2** or **ESP_N
 * Version 2.22.00 and later supports **Stepper Motors**
 * Version 2.22.4 and later supports ESP_NOW (E**LRS Backpack**) 
 
-Includes support for display modules, including HUD display option, and on-the-box GPS and/or Compass.
+Includes support for display modules, including **HUD display** option, and **on-the-box GPS and/or Compass**.
