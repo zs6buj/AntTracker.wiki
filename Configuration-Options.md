@@ -70,7 +70,7 @@ Select a Motor Type
 
  General Settings:
 
- Select these General Settings by un-commenting the appropriate #define
+ Select the General Settings below by un-commenting the appropriate #define
  #define QLRS    variant of Mavlink 
  #define Data_Streams_Enabled   This option requests data streams to be sent from FC. Requires both rx and tx lines to FC. Rather set SRx in Mission Planner
 
