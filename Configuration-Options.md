@@ -1,14 +1,14 @@
   Before you build/compile the tracker firmware, you should edit config.h according to your circumstances and equipment 
  
 Select Motor Type
-SERVO
-STEPPER
+* SERVO
+* STEPPER
  Select ESP32 Board Variant by un-commenting the appropriate #define in config.h 
-1 ESP32 Dev Module - there are several sub-variants that work
-4 Heltec Wifi Kit 32 
-5 LILYGO® TTGO T-Display ESP32 1.14" ST7789 Colour LCD
-6 LILYGO® TTGO T2 ESP32 OLED Arduino IDE board = "ESP32 Dev Module"
-7 ESP32 Dev Module with ILI9341 2.8" colour TFT SPI 240x320
+* 1 ESP32 Dev Module - there are several sub-variants that work
+* 4 Heltec Wifi Kit 32 
+* 5 LILYGO® TTGO T-Display ESP32 1.14" ST7789 Colour LCD
+* 6 LILYGO® TTGO T2 ESP32 OLED Arduino IDE board = "ESP32 Dev Module"
+* 7 ESP32 Dev Module with ILI9341 2.8" colour TFT SPI 240x320
 
 
  Select Input Channel. How does telemetry enter the tracker?
