@@ -68,6 +68,7 @@ Select a Motor Type
 
 ![image](https://github.com/user-attachments/assets/ed5f6f60-ad17-4c7e-ad53-f60f202f7c15)
 
+ General Settings:
 
  Select these General Settings by un-commenting the appropriate #define
  #define QLRS    variant of Mavlink 
