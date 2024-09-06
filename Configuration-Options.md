@@ -64,7 +64,10 @@ Select a Motor Type
 
  For BLE 4.2 you need to enter the SERVICE_UUID, CHARACTERISTIC_MSG_UUID and BLE Server Name of the sending device
 
- For ESP NOW / ELRS Backpack you need to enter the UID resulting from hashing your secret binding phrase. This must be obtained by launching the **ExpressLRS Configurator** 
+ For ESP NOW / ELRS Backpack you need to enter the UID resulting from hashing your secret binding phrase. This must be obtained by launching https://expresslrs.github.io/web-flasher/, enter your binding phrase, then make a note of the UID. Enter the 6 numbers between the commas
+
+![image](https://github.com/user-attachments/assets/ed5f6f60-ad17-4c7e-ad53-f60f202f7c15)
+
 
  Select these General Settings by un-commenting the appropriate #define
  #define QLRS    variant of Mavlink 
