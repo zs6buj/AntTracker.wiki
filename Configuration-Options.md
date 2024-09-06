@@ -3,6 +3,7 @@
 Select Motor Type
 * SERVO
 * STEPPER
+
  Select ESP32 Board Variant by un-commenting the appropriate #define in config.h 
 * 1 ESP32 Dev Module - there are several sub-variants that work
 * 4 Heltec Wifi Kit 32 
