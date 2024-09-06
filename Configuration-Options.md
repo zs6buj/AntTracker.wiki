@@ -1,6 +1,6 @@
   Before you build/compile the tracker firmware, you should edit config.h according to your circumstances and equipment 
  
-Select Motor Type
+Select a Motor Type
 * SERVO
 * STEPPER
 
@@ -12,13 +12,14 @@ Select Motor Type
 * 7 ESP32 Dev Module with ILI9341 2.8" colour TFT SPI 240x320
 
 
- Select Input Channel. How does telemetry enter the tracker?
+ Select Input Medium. How does telemetry enter the tracker?
  Select one only of these input channels by un-commenting the appropriate #define in config.h 
- 0    Serial Port (default) - all protocols        
- 1    Mavlink BlueTooth Classic- ESP32 
- 2    Mavlink WiFi - ESP only
- 3    FrSky UDP - ESP only
- 4    FrSky BT classic - ESP32 only
+ 0    UART (default) - all protocols        
+ 1    BlueTooth Classic- ESP32 
+ 2    WiFi UDP - ESP only
+ 3    Bluetooth Classic - ESP32 only
+ 4    Bluetooth Low Energy (BLE4.2) - ESP32 only
+ 5    ESP_NOW (ELRS Backpack)
 
  Select only one Telemetry Protocol by un-commenting the appropriate #define
 
@@ -31,6 +32,7 @@ Select Motor Type
  6 LTM
  7 MSP (not implemented)
  8 GPS NMEA
+ 9 CRSF
 
  Select one heading source. We use this to relate the external world of co-ordinates to the internal tracker co-ordinates.
  1 Flight Computer GPS 
@@ -52,22 +54,17 @@ Select Motor Type
  If power is lost and restored within decay secs, the home position is restored from non volatile memory (NVM) #define 
  #home_decay_secs 60 
 
- Set Bluetooth Settings by un-commenting the appropriate #define
+ Set Bluetooth and BLE settings by un-commenting the appropriate #define
  NOTE: The Bluetooth class library uses a lot of application memory. During Compile/Flash
  you may need to select Tools/Partition Scheme: "Minimal SPIFFS (1.9MB APP ...) in the Arduino IDE
 
- We have two possible Bluetooth channels, one for Mavlink and another for FrSky telemetry
-
- Mavlink
  1 Master Mode - active, initiate connection with slave name
  2 Slave Mode - passive, advertise our hostname & wait for master to connect to us
- Now enter the Mavlink slave name between the double quotes, for example "Mavlink2BT" or "TARANISEP"
+ Now enter the  slave name between the double quotes, for example "Mavlink2BT" or "TARANISEP"
 
- FrSky
- 1 Master Mode - active, initiate connection with slave name
- 2 Slave Mode - passive, advertise our hostname & wait for master to connect to us
- Now enter the Mavlink slave name between the double quotes, for example "Frs2BT"
+ For BLE 4.2 you need to enter the SERVICE_UUID, CHARACTERISTIC_MSG_UUID and BLE Server Name of the sending device
 
+ For ESP NOW / ELRS Backpack you need to enter the UID resulting from hashing your secret binding phrase. This must be obtained by launching the **ExpressLRS Configurator** 
 
  Select these General Settings by un-commenting the appropriate #define
  #define QLRS    variant of Mavlink 
